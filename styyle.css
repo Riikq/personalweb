@@ -1,0 +1,182 @@
+:root {
+  color-scheme: dark;
+  --mono:
+    "0xProto Nerd Font Mono", "0xProto", ui-monospace, SFMono-Regular, Menlo,
+    Consolas, monospace;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: #000;
+  color: #fff;
+  font: 16px/1.4 var(--mono);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 48rem;
+  margin: 0 auto;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover,
+a:focus-visible {
+  text-decoration: underline;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.banner {
+  width: 100%;
+  aspect-ratio: 1600/291;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+td {
+  padding: 0.3rem 0.8rem;
+  vertical-align: top;
+}
+td:first-child {
+  white-space: nowrap;
+}
+td:nth-child(2) {
+  overflow-wrap: anywhere;
+  width: 100%;
+}
+td:last-child {
+  text-align: left;
+  white-space: nowrap;
+}
+.channel td {
+  background: #0e2440;
+}
+.channel td:last-child {
+  background: #224f85;
+}
+.support td {
+  background: #3a220a;
+}
+.support td:last-child {
+  background: #7a4a18;
+}
+.contact td {
+  background: #122b1c;
+}
+.contact td:last-child {
+  background: #285c3d;
+}
+.other td {
+  background: #171717;
+}
+.other td:last-child {
+  background: #333;
+}
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.42rem;
+  margin: 1.5rem 0 1rem;
+  flex-wrap: wrap;
+}
+.icons img {
+  width: 2.4rem;
+  height: 2.4rem;
+}
+@media (max-width: 32rem) {
+  html {
+    font-size: 14px;
+  }
+  td {
+    padding: 0.3rem 0.5rem;
+  }
+  td:first-child {
+    white-space: normal;
+  }
+  .icons {
+    gap: 0.25rem;
+  }
+  .icons img {
+    width: 1.9rem;
+    height: 1.9rem;
+  }
+  .pfp {
+    width: 50%;
+  }
+}
+.pfp {
+  width: min(34%, 14rem);
+  margin: 0 auto;
+}
+h1 {
+  font-size: 1.75rem;
+  font-weight: 400;
+  text-align: center;
+  margin: 1.25rem 0 2.5rem;
+}
+h4 {
+  font-weight: 400;
+  text-align: center;
+  margin: 1.25rem 0 2.5rem;
+}
+.resume {
+  font:
+    15px/1.45 "Latin Modern Roman",
+    "CMU Serif",
+    "Computer Modern",
+    Georgia,
+    serif;
+  padding: 0 1.25rem 3rem;
+}
+.resume h2 {
+  font-variant: small-caps;
+  font-weight: 400;
+  color: #7d9be0;
+  border-bottom: 1px solid #26428b;
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+.resume a {
+  color: #9db4ff;
+}
+.item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 0.6rem;
+}
+.item b {
+  font-weight: 700;
+}
+.item .r {
+  margin-left: auto;
+}
+.item i,
+.item .r {
+  color: #ccc;
+}
+.resume ul {
+  margin: 0.25rem 0;
+  padding-left: 1.25rem;
+}
+.resume li {
+  margin: 0.1rem 0;
+}
+.resume .head {
+  color: #ccc;
+}
+footer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #8fdde6;
+  padding: 0 0 1.5rem;
+}
